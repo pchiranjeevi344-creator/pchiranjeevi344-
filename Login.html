@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects & Mini Projects Showcase</title>
+  <style>
+    /* ===== General Styles ===== */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #2c3e50, #3498db);
+      color: #fff;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0, 0, 0, 0.4);
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #f0f0f0;
+    }
+
+    /* ===== Project Grid ===== */
+    .projects-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .project-card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+    .project-card:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .project-card .content {
+      padding: 20px;
+    }
+    .project-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.4rem;
+    }
+    .project-card p {
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+    }
+    .project-card a {
+      display: inline-block;
+      padding: 10px 15px;
+      background: #ff9800;
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    .project-card a:hover {
+      background: #e68900;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.5);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== Header Section ===== -->
+  <header>
+    <h1>My Projects Showcase</h1>
+    <p>Here are some of my projects and mini-projects</p>
+  </header>
+
+  <!-- ===== Project Grid ===== -->
+  <div class="projects-container">
+    <div class="project-card">
+      <img src="https://via.placeholder.com/400x200" alt="Portfolio Website Preview">
+      <div class="content">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio website built using HTML, CSS, and JavaScript.</p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="https://via.placeholder.com/400x200" alt="Weather App Preview">
+      <div class="content">
+        <h3>Weather App</h3>
+        <p>A weather forecast app using JavaScript API integration.</p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="https://via.placeholder.com/400x200" alt="Calculator Preview">
+      <div class="content">
+        <h3>Calculator</h3>
+        <p>A simple calculator built with HTML, CSS, and JavaScript.</p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="https://via.placeholder.com/400x200" alt="Mini Quiz App Preview">
+      <div class="content">
+        <h3>Mini Quiz App</h3>
+        <p>A mini project where users can take quizzes and see scores instantly.</p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    &copy; 2025 My Projects Showcase | Designed by Me
+  </footer>
+</body>
+</html>
